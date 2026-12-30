@@ -113,10 +113,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [The Board Game Database Agentic Access](https://apis.io/agentic-access/theboardgamedb-com/theboardgamedb-com-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
+- [Comment](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-comment/)
 - [Game](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-game/)
 - [GameRowDetails](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-game-row-details/)
 - [GameSummary](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-game-summary/)
@@ -126,6 +127,7 @@ The data models the API reads and writes.
 - [PublisherApplication](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-publisher-application/)
 - [PublisherSubmission](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-publisher-submission/)
 - [RepresentedPublisher](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-represented-publisher/)
+- [Video](https://apis.io/schemas/theboardgamedb-com/theboardgamedb-com-video/)
 
 #### JSON-LD (1)
 
@@ -189,23 +191,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 67.4** — exemplar · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 62.9** — strong · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.3 |
-| Contract quality | 71.2 |
-| Contract governance | 79.1 |
-| Operational transparency | 47.1 |
-| Developer ergonomics | 62.1 |
-| Access clarity | 59.1 |
+| Contract quality | 74.2 |
+| Contract governance | 35.6 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 57.6 |
+| Access clarity | 61.7 |
 
-**Agent readiness 59.6** — agent-ready (gated down from agent-native)
+**Agent readiness 55.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
